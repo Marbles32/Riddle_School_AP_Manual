@@ -10,5 +10,4 @@ Every room and item pickup is a location. You may freely pick up items so long a
 For example, in Riddle School 2, you can pick up the four quarters at the beginning regardless of your checks. However, you may not trade them in for the whistle until you get the "Money" check.
 The exception to this is Riddle School 5's dream segments. No items are needed to complete these. However, you will need the "Escape Pods" item in order to progress past them.
 
-Currently, the manual is not completed. I have currently finished Riddle School 1, 2, 3, 4, 5, and Riddle Transfer 1. I hope to release Riddle Transfer 2 as soon as I can.
-(However, I have completely mapped out the logic for every game, so hopefully it shouldn't take too long...)
+If you run into any logic errors, please let me know! My discord username is @marbles32.
